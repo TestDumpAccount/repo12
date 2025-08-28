@@ -1,1 +1,7 @@
 
+name: 'iCredible Git Secaasurity'
+author: 'iCredible'
+description: 'Secure repository backup and restore with encryption'
+branding:
+  icon: 'shield'
+  color: 'red'
